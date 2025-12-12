@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meesho Clone - Online Shopping</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <div class="logo">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>MEESHO</span>
+                </div>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search for products, brands and more">
+                </div>
+            </div>
+            <div class="nav-right">
+                <a href="#"><i class="fas fa-download"></i> Download App</a>
+                <a href="#"><i class="fas fa-user"></i> Profile</a>
+                <a href="#"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-count">0</span></a>
+            </div>
+        </nav>
+        
+        <!-- Categories -->
+        <div class="categories">
+            <a href="#" class="category active">Women Ethnic</a>
+            <a href="#" class="category">Women Western</a>
+            <a href="#" class="category">Men</a>
+            <a href="#" class="category">Kids</a>
+            <a href="#" class="category">Home & Kitchen</a>
+            <a href="#" class="category">Beauty & Health</a>
+            <a href="#" class="category">Jewellery & Accessories</a>
+            <a href="#" class="category">Bags & Footwear</a>
+            <a href="#" class="category">Electronics</a>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <h2>Lowest Prices</h2>
+                <p>Best Quality Shopping</p>
+                <button class="shop-btn">Shop Now</button>
+            </div>
+            <div class="slide">
+                <h2>Free Delivery</h2>
+                <p>On Orders Above ₹499</p>
+                <button class="shop-btn">Explore</button>
+            </div>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- Top Categories -->
+    <section class="top-categories">
+        <h2>Top Categories to choose from</h2>
+        <div class="category-grid">
+            <div class="cat-card">
+                <div class="cat-icon">👗</div>
+                <p>Women Ethnic</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">👚</div>
+                <p>Women Western</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">👕</div>
+                <p>Men</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">👶</div>
+                <p>Kids</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">💄</div>
+                <p>Beauty & Health</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <h2>Trending Products</h2>
+        <div class="product-grid" id="productContainer">
+            <!-- Products will be loaded by JavaScript -->
+        </div>
+        <button class="load-more" id="loadMore">Load More Products</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Shop Non-Stop on Meesho</h3>
+                <p>Trusted by more than 1 Crore Indians</p>
+                <p>Cash on Delivery | Free Delivery</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: support@meesho.com</p>
+                <p>Phone: 1800-123-4567</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Meesho Clone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <p>Total: ₹<span id="cartTotal">0</span></p>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
